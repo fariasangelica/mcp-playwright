@@ -1,0 +1,1 @@
+please, navigate to the page https://www.saucedemo.com/
